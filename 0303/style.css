@@ -1,0 +1,29 @@
+body {
+    background-color: aliceblue;
+    text-align: center;
+}
+
+
+.poga{
+    position: absolute;
+    padding: 10px 20px;
+    background-color: rgb(155, 187, 176);
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+}
+
+.poga:hover{
+    background-color: rgb(103, 156, 138);
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+
+img{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    display: none;
+}
